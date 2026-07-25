@@ -35,6 +35,7 @@ print(pca.components_)               #各主成分的方向向量
 '''选择n_components的超参数验证曲线'''
 '''实际上因为PCA是线性降维算法，所以n_components的选择不会影响降维后的结果，只会影响降维后数据的维度'''
 '''所以可以让PCA维度不变，直接画出前k个主成分的累计方差贡献率曲线，然后以此为依据选择n_components的值'''
+
 pca_line=PCA().fit(X)
 plt.plot([1,2,3,4],np.cumsum(pca_line.explained_variance_ratio_))
 plt.xticks([1,2,3,4])

@@ -5,6 +5,7 @@ from sklearn.model_selection import GridSearchCV
 from sklearn.model_selection import cross_val_score
 import matplotlib.pyplot as plt
 import pandas as pd
+
 '''
 1）模型太复杂或者太简单，都会让泛化误差高，我们追求的是位于中间的平衡点
 2）模型太复杂就会过拟合，模型太简单就会欠拟合

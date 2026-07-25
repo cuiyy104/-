@@ -43,6 +43,7 @@ print(f'轮廓系数: {silhouette_score(X, y_pred)}')
 
 # 卡林斯基-哈拉巴斯指数（Calinski-Harabasz Index）
 # 该指标越高越好，衡量簇的密集度和簇间离散度之比
+
 from sklearn.metrics import calinski_harabasz_score
 print(f'卡林斯基指数: {calinski_harabasz_score(X, y_pred)}')
 
